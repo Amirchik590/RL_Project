@@ -1,0 +1,21 @@
+includes:
+  - base.yaml
+  - data_math.yaml
+  - model_gemma2_2b_it.yaml
+  - full500_eval_common.yaml
+experiment:
+  name: exp_scaling_6h
+  seed: 42
+  tags:
+    - scaling
+    - constrained_6h
+adapter:
+  use_lora: false
+data:
+  eval_limit: 48
+decode:
+  scaling_budgets_k:
+    - 1
+    - 2
+    - 4
+    - 8

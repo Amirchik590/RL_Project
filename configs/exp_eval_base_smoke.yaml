@@ -1,0 +1,16 @@
+includes:
+  - base.yaml
+  - data_math.yaml
+  - model_smoke_tiny_gpt2.yaml
+experiment:
+  name: exp_eval_base
+  seed: 42
+  tags:
+    - smoke
+data:
+  use_debug_split: true
+  eval_limit: 16
+adapter:
+  use_lora: false
+train:
+  max_new_tokens_eval: 48

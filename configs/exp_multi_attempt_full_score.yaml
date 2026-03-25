@@ -1,0 +1,8 @@
+includes:
+  - multi_attempt_common.yaml
+experiment:
+  name: exp_multi_attempt_full_score
+  seed: 42
+  tags:
+    - multi_attempt
+    - pilot

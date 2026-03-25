@@ -1,0 +1,15 @@
+model:
+  name_or_path: google/gemma-2-2b-it
+  smoke_model_name_or_path: sshleifer/tiny-gpt2
+  use_smoke_model_if_gemma_unavailable: true
+  torch_dtype: float32
+adapter:
+  use_lora: true
+  use_4bit: false
+  lora_r: 8
+  lora_alpha: 16
+  lora_dropout: 0.05
+  target_modules:
+    - c_attn
+    - c_proj
+    - c_fc

@@ -1,0 +1,35 @@
+experiment:
+  name: base
+  seed: 42
+  tags: []
+data:
+  dataset_name: EleutherAI/hendrycks_math
+  split_manifest: data_splits/math500_seed_42.json
+  debug_manifest: data_splits/debug_seed_42.json
+model:
+  name_or_path: google/gemma-2-2b-it
+  smoke_model_name_or_path: sshleifer/tiny-gpt2
+  use_smoke_model_if_gemma_unavailable: false
+adapter:
+  use_lora: true
+  use_4bit: false
+train:
+  learning_rate: 5.0e-6
+  beta1: 0.01
+  beta2: 0.1
+  alpha: 10.0
+  per_device_batch_size: 1
+  gradient_accumulation_steps: 8
+  max_steps: 20
+  checkpoint_every: 10
+  max_new_tokens_train: 256
+  max_new_tokens_eval: 384
+  temperature: 1.0
+  do_sample: true
+decode:
+  greedy_temperature: 0.0
+  scaling_temperature: 0.7
+outputs:
+  root_dir: outputs
+  report_dir: report
+  presentation_dir: presentation

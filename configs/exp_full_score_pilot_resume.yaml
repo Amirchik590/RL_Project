@@ -1,0 +1,4 @@
+includes:
+  - exp_full_score_pilot.yaml
+train:
+  resume_from: outputs/exp_full_score/checkpoint_last

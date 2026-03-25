@@ -1,0 +1,4 @@
+data:
+  dataset_name: EleutherAI/hendrycks_math
+  split_manifest: data_splits/math500_seed_42.json
+  debug_manifest: data_splits/debug_seed_42.json

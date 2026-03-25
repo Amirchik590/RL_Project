@@ -1,0 +1,12 @@
+includes:
+  - base.yaml
+  - data_math.yaml
+  - model_gemma2_2b_it.yaml
+  - full500_eval_common.yaml
+experiment:
+  name: exp_no_stage1
+  seed: 42
+  tags:
+    - pilot
+    - full500_eval
+

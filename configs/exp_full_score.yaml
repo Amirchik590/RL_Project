@@ -1,0 +1,13 @@
+includes:
+  - base.yaml
+  - data_math.yaml
+  - model_gemma2_2b_it.yaml
+  - lora.yaml
+experiment:
+  name: exp_full_score
+  seed: 42
+  tags: []
+train:
+  max_steps: 300
+  checkpoint_every: 25
+  gradient_accumulation_steps: 16

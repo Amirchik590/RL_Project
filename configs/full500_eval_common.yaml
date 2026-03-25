@@ -1,0 +1,5 @@
+outputs:
+  root_dir: outputs_full500
+train:
+  max_new_tokens_eval: 192
+

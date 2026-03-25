@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+
+outputs/
+outputs_full500/
+report/
+presentation/
+delivery/
+notes/
+score_repro.egg-info/

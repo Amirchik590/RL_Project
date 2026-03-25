@@ -1,0 +1,20 @@
+includes:
+  - base.yaml
+  - data_math.yaml
+  - model_smoke_tiny_gpt2.yaml
+experiment:
+  name: exp_no_stage1
+  seed: 42
+  tags:
+    - smoke
+    - no_stage1
+data:
+  use_debug_split: true
+  train_limit: 32
+  eval_limit: 16
+train:
+  max_steps: 20
+  checkpoint_every: 10
+  gradient_accumulation_steps: 2
+  max_new_tokens_train: 32
+  max_new_tokens_eval: 48

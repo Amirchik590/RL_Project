@@ -1,0 +1,9 @@
+includes:
+  - base.yaml
+  - data_math.yaml
+  - model_gemma2_2b_it.yaml
+experiment:
+  name: exp_scaling
+  seed: 42
+adapter:
+  use_lora: false

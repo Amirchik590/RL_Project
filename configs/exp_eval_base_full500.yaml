@@ -1,0 +1,10 @@
+includes:
+  - exp_eval_base.yaml
+  - full500_eval_common.yaml
+experiment:
+  name: exp_eval_base
+  seed: 42
+  tags:
+    - pilot
+    - full500_eval
+

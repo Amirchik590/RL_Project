@@ -1,0 +1,9 @@
+includes:
+  - base.yaml
+  - data_math.yaml
+  - model_gemma2_2b_it.yaml
+  - full500_eval_common.yaml
+data:
+  eval_limit: 32
+train:
+  max_new_tokens_eval: 192

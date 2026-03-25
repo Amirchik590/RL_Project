@@ -1,0 +1,7 @@
+includes:
+  - multi_attempt_common.yaml
+experiment:
+  name: exp_multi_attempt_base
+  seed: 42
+  tags:
+    - multi_attempt

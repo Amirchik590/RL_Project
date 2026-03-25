@@ -1,0 +1,5 @@
+model:
+  name_or_path: google/gemma-2-2b-it
+  torch_dtype: bfloat16
+  device_map: auto
+  trust_remote_code: false

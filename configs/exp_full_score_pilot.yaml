@@ -1,0 +1,21 @@
+includes:
+  - base.yaml
+  - data_math.yaml
+  - model_gemma2_2b_it.yaml
+  - qlora_4bit.yaml
+experiment:
+  name: exp_full_score
+  seed: 42
+  tags:
+    - pilot
+    - qlora
+data:
+  train_limit: 128
+  eval_limit: 32
+train:
+  max_steps: 10
+  checkpoint_every: 5
+  gradient_accumulation_steps: 1
+  per_device_batch_size: 1
+  max_new_tokens_train: 96
+  max_new_tokens_eval: 192

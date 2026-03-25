@@ -1,0 +1,14 @@
+includes:
+  - base.yaml
+  - data_math.yaml
+  - model_gemma2_2b_it.yaml
+  - lora.yaml
+experiment:
+  name: exp_no_stage1
+  seed: 42
+  tags:
+    - no_stage1
+train:
+  max_steps: 600
+  checkpoint_every: 25
+  gradient_accumulation_steps: 16

@@ -1,0 +1,20 @@
+includes:
+  - base.yaml
+  - data_math.yaml
+  - model_gemma2_2b_it.yaml
+  - lora.yaml
+experiment:
+  name: exp_debug_gemma
+  seed: 42
+  tags:
+    - debug
+data:
+  use_debug_split: true
+  train_limit: 32
+  eval_limit: 16
+train:
+  max_steps: 20
+  checkpoint_every: 10
+  gradient_accumulation_steps: 2
+  max_new_tokens_train: 128
+  max_new_tokens_eval: 192

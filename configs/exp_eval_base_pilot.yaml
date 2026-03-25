@@ -1,0 +1,15 @@
+includes:
+  - base.yaml
+  - data_math.yaml
+  - model_gemma2_2b_it.yaml
+experiment:
+  name: exp_eval_base
+  seed: 42
+  tags:
+    - pilot
+data:
+  eval_limit: 32
+adapter:
+  use_lora: false
+train:
+  max_new_tokens_eval: 192
